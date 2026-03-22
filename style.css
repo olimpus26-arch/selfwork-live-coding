@@ -1,0 +1,111 @@
+/* variabili */
+
+:root{
+    --vl1: rgb(27, 21, 64);
+    --vl2: rgb(21, 9, 38);
+    --vll: rgb(54, 24, 84);
+}
+
+/* stile fonts */
+
+*{
+    font-family: montserrat, sans-serif;
+    font-weight: 200;
+    color: white;
+}
+
+h2, h3{
+    font-family: montserrat, sans-serif;
+    font-weight: 400;
+}
+
+h1{
+    font-family: montserrat, sans-serif;
+    font-weight: 600;
+}
+
+
+/* stile sezione header */
+
+.join{
+    background-image: url(./media/bg-1.jpg);
+}
+
+.btn{
+    border: solid 1px yellow;
+    color: yellow;
+}
+
+.btn:hover{
+    background-color: yellow;
+    color: black;
+}
+
+.calendar{
+    color: yellow;
+}
+
+/* stile sezione impara */
+
+.impara{
+    background-color: var(--vl1);
+}
+
+/* stile sezione chi siamo */
+
+.chi-siamo{
+    background-color: var(--vl2);
+    padding: 100px 20px;
+}
+
+.h2{
+    color: yellow;
+}
+
+/* stile sezione marco */
+
+.marco{
+    background-image: url(./media/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* stile modale */
+
+.modal-fade, .modal-content, .modal-header, .modal-body, .modal-footer{
+    background-color: var(--vl1);
+}
+.btn-2{
+    background-color: yellow;
+    color: black;
+    
+}
+
+.btn-2:hover{
+    background-color: black;
+    color: white;
+}
+.cal-minus{
+    background-color: yellow;
+    color: whitesmoke;
+    font-size: 50px;
+    margin-right: 20px;
+    border-radius: 50%;
+    padding: 10px 20px;
+}
+
+.dati{
+    background-color: var(--vl1);
+    border: none;
+    border-bottom: 1px solid var(--vll);
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+
+
